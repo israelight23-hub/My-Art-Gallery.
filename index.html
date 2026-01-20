@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Endless Art Gallery</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>INFINITE<span class="accent-text">ART</span></h1>
+        <div class="header-subtitle">Scroll to explore</div>
+    </header>
+
+    <!-- Gallery View -->
+    <div id="gallery-view">
+        <div class="gallery-grid" id="gallery-grid">
+            <!-- Items injected via JS -->
+        </div>
+        <div class="loader" id="loader">Curating more art...</div>
+    </div>
+
+    <!-- Detail View Overlay -->
+    <div id="detail-view">
+        <button class="back-btn" id="back-btn">
+            <span>&#8592;</span> Back to Gallery
+        </button>
+        
+        <div class="detail-container">
+            <div class="detail-hero">
+                <img src="" alt="" class="detail-image" id="dt-img">
+            </div>
+            <div class="detail-content">
+                <div class="detail-header">
+                    <h2 class="detail-title" id="dt-title">Artwork Title</h2>
+                    <div class="detail-artist" id="dt-artist">Artist Name</div>
+                </div>
+                
+                <div class="detail-grid">
+                    <div class="detail-desc" id="dt-desc">
+                        <!-- Description injected here -->
+                    </div>
+                    
+                    <div class="detail-meta">
+                        <div class="meta-item">
+                            <span class="meta-label">Year</span>
+                            <span class="meta-value" id="dt-year">2023</span>
+                        </div>
+                        <div class="meta-item">
+                            <span class="meta-label">Medium</span>
+                            <span class="meta-value" id="dt-medium">Oil on Canvas</span>
+                        </div>
+                        <div class="meta-item">
+                            <span class="meta-label">Dimensions</span>
+                            <span class="meta-value" id="dt-dim">120 x 80 cm</span>
+                        </div>
+                        <div class="meta-item">
+                            <span class="meta-label">Style</span>
+                            <span class="meta-value" id="dt-style">Abstract Expressionism</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
